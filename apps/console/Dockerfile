@@ -11,7 +11,7 @@ COPY packages/codegen/package.json ./packages/codegen/
 COPY packages/config-typescript/package.json ./packages/config-typescript/
 COPY packages/eslint-config/package.json ./packages/eslint-config/
 
-RUN bun install --frozen-lockfile
+RUN bun install
 
 # Stage 2: Build the Next.js app
 FROM oven/bun:1-alpine AS builder
